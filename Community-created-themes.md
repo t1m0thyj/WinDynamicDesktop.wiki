@@ -1,5 +1,3 @@
-# Community created themes
-
 The themes on this page have been created by users of WinDynamicDesktop. To use a custom theme in the app, download the JSON file and install the theme using the "Import from file..." button in the theme manager. If you want to create your own custom theme, see [this page](Creating-custom-themes) for instructions.
 
 ## Earth View
