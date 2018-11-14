@@ -1,5 +1,3 @@
-# Creating custom themes
-
 WinDynamicDesktop includes the Mojave dynamic desktop themes by default, and you can download community created themes [here](Community-created-themes). If you want to use a different set of wallpaper images, follow the instructions below to create your own custom theme.
 
 ## Image files
