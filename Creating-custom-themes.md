@@ -10,7 +10,7 @@ Each of the images you want to use in your theme must have the same filename, ex
 
 Theme files use the JSON format, which is human readable and easy to write. A nice online editor for JSON is available [here](https://www.jsonschemavalidator.net/), which validates the file as you type it.
 
-The name of the JSON file must be the name of the theme, with any spaces replaced by underscores, plus the `.json` extension (e.g., `Mojave_Desert.json`). Sample theme files can be found [here](https://github.com/t1m0thyj/WinDynamicDesktop/src/themes) to see how they should be formatted. The following values are required in a theme file:
+The name of the JSON file must be the name of the theme, with any spaces replaced by underscores, plus the `.json` extension (e.g., `Mojave_Desert.json`). Sample theme files can be found [here](https://github.com/t1m0thyj/WinDynamicDesktop/tree/master/src/themes) to see how they should be formatted. The following values are required in a theme file:
 
 * `imagesZipUri` - String telling the app where to look for images, must be one of the following:
     * Local path - Path to folder containing theme images that the app can copy from. Must start with `file://` (e.g., `file://C:/Users/Admin/Pictures`).
