@@ -8,3 +8,30 @@ Image Credits: [Himawari 8](http://himawari8.nict.go.jp/)
 ![Earth View thumbnail](https://box.heliohost.org/thumbnails/earth_view.png)
 
 [Download Link](https://box.heliohost.org/Earth_View.json)
+
+## High Sierra
+
+Created by @SteveyCario  
+Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/mojave) (watermark in bottom corner)
+
+![New York thumbnail](https://box.heliohost.org/thumbnails/high_sierra.png)
+
+[Download Link](https://box.heliohost.org/High_Sierra.json)
+
+## New York
+
+Created by @SteveyCario  
+Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/mojave) (watermark in bottom corner)
+
+![New York thumbnail](https://box.heliohost.org/thumbnails/new_york.png)
+
+[Download Link](https://box.heliohost.org/New_York.json)
+
+## San Francisco
+
+Created by @SteveyCario  
+Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/mojave) (watermark in bottom corner)
+
+![New York thumbnail](https://box.heliohost.org/thumbnails/san_francisco.png)
+
+[Download Link](https://box.heliohost.org/San_Francisco.json)
