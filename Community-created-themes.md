@@ -2,8 +2,9 @@ The themes on this page have been created by users of WinDynamicDesktop. To use 
 
 ## Earth View
 
-Created by @Bagetta
+Created by @Bagetta  
+Image Credits: [Himawari 8](http://himawari8.nict.go.jp/)
 
-![Earth View thumbnail](https://box.heliohost.org/earth_view_thumbnail.png)
+![Earth View thumbnail](https://box.heliohost.org/thumbnails/earth_view.png)
 
 [Download Link](https://box.heliohost.org/Earth_View.json)
