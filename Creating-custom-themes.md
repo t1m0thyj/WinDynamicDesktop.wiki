@@ -17,6 +17,7 @@ The name of the JSON file must be the name of the theme, with any spaces replace
     * Internet URL - Direct link to ZIP file containing theme images that the app can download and extract (e.g., `https://files.rb.gd/mojave_dynamic.zip`). Can contain multiple links separated by a pipe character (`|`) if there are download mirrors.
     * `null` - App will not look for images. You must manually copy them to the *images* folder.
 * `imageFilename` - String containing the filename of each wallpaper image, with an asterisk (`*`) substituted for the image number (e.g., `mojave_dynamic_*.jpeg`).
+* `imageCredits` - String containing the name of the person or company that the images should be credited to (e.g., `Apple`, `Bob Ross`).
 * `dayImageList` - Array of numbers listing the image numbers to display throughout the day (between sunrise and sunset). They will display in the order you list them, each for the same length of time. If you have 12 images listed and there are 12 hours between sunrise and sunset, each image will show for an hour.
 * `nightImageList` - Array of numbers listing the image numbers to display throughout the night (between sunset and sunrise). The behavior is identical to `dayImageList` which is described above.
 
