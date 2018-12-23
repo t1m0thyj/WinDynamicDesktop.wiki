@@ -26,30 +26,3 @@ Image Credits: [Olly Moss](http://ollymoss.com/firewatch/) (watermark in bottom 
 ![Firewatch thumbnail](https://box.heliohost.org/thumbnails/firewatch.png)
 
 [Download Link](https://box.heliohost.org/Firewatch.json)
-
-## High Sierra
-
-Created by @SteveyCario  
-Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/mojave) (watermark in bottom corner)
-
-![New York thumbnail](https://box.heliohost.org/thumbnails/high_sierra.png)
-
-[Download Link](https://box.heliohost.org/High_Sierra.json)
-
-## New York
-
-Created by @SteveyCario  
-Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/mojave) (watermark in bottom corner)
-
-![New York thumbnail](https://box.heliohost.org/thumbnails/new_york.png)
-
-[Download Link](https://box.heliohost.org/New_York.json)
-
-## San Francisco
-
-Created by @SteveyCario  
-Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/mojave) (watermark in bottom corner)
-
-![New York thumbnail](https://box.heliohost.org/thumbnails/san_francisco.png)
-
-[Download Link](https://box.heliohost.org/San_Francisco.json)
