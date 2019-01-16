@@ -11,7 +11,7 @@ Contributed by @PaQshet
 
 ## Earth
 
-Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwallpaper/)*
+Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*
 
 ![Earth thumbnail](https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-earth.png)
 
@@ -37,7 +37,7 @@ Contributed by @danimart1991
 
 ## High Sierra
 
-Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwallpaper/)*
+Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*
 
 ![High Sierra thumbnail](https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-highsierra.png)
 
@@ -45,7 +45,7 @@ Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwallpape
 
 ## New York
 
-Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwallpaper/)*
+Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*
 
 ![New York thumbnail](https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-newyork.png)
 
@@ -53,7 +53,7 @@ Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwallpape
 
 ## San Francisco
 
-Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwallpaper/)*
+Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*
 
 ![San Francisco thumbnail](https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-sanfrancisco.png)
 
