@@ -1,3 +1,5 @@
+## Finding where app is installed
+
 If you are looking for any of the following:
 * Error log (`WinDynamicDesktop.exe.log`)
 * Settings file (`settings.conf`)
