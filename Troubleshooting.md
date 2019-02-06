@@ -11,3 +11,12 @@ the folder where these are located will be different depending on how you instal
 * Portable EXE - Folder where the app EXE is
 
 Note: `%LOCALAPPDATA%` is an environment variable that you can type into File Explorer and it should automatically take you to your Local AppData folder.
+
+## Obtaining detailed logs
+
+When reporting an issue it is useful to provide as much info as possible to reproduce it. The file `WinDynamicDesktop.exe.log` only contains information about any errors that have occurred. Follow these steps to log all of your app config data (with location info redacted for privacy):
+
+1. Download [`wdd-logger.exe`](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/wdd-logger.exe).
+2. Copy the EXE to the same folder where `WinDynamicDesktop.exe` is located (see the section above if you don't know where it is).
+3. Double-click on `wdd-logger.exe` to run it. You should see a file `wdd-report.log` get created in the same folder after a few seconds.
+4. Attach the `wdd-report.log` file to your bug report.
