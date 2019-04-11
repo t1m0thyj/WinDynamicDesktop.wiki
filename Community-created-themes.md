@@ -1,62 +1,81 @@
 The themes on this page have been created by users of WinDynamicDesktop. To use a custom theme in the app, download the JSON file and install the theme using the "Import from file..." button in the theme manager. If you want to create your own custom theme, see [this page](Creating-custom-themes) for instructions.
+***
+<img align="left" alt="BitDay thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/bitday.png" width=400>
+<br/>
 
-## BitDay
+### BitDay
 
 Image Credits: [BloodyMarvellous](https://www.reddit.com/user/BloodyMarvellous)  
 Contributed by @PaQshet
 
-![BitDay thumbnail](https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/bitday.png)
+[Download Link](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/BitDay.zip)  
+<br/><br/>
+***
+<img align="left" alt="Earth thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-earth.png" width=400>
+<br/>
 
-[Download Link](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/BitDay.zip)
+### Earth
 
-## Earth
+Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*  
+<br/>
 
-Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*
+[Download Link](https://www.jetsoncreative.com/24hourwindows/)  
+<br/><br/>
+***
+<img align="left" alt="Earth View thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/earth_view.png" width=400>
+<br/>
 
-![Earth thumbnail](https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-earth.png)
-
-[Download Link](https://www.jetsoncreative.com/24hourwindows/)
-
-## Earth View
+### Earth View
 
 Image Credits: [Himawari 8](http://himawari8.nict.go.jp/)  
 Contributed by @Bagetta
 
-![Earth View thumbnail](https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/earth_view.png)
+[Download Link](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/Earth_View.zip)  
+<br/><br/>
+***
+<img align="left" alt="Firewatch thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/firewatch.png" width=400>
+<br/>
 
-[Download Link](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/Earth_View.zip)
-
-## Firewatch
+### Firewatch
 
 Image Credits: [Olly Moss](http://ollymoss.com/firewatch/)*  
 Contributed by @danimart1991
 
-![Firewatch thumbnail](https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/firewatch.png)
+[Download Link](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/Firewatch.zip)  
+<br/><br/>
+***
+<img align="left" alt="High Sierra thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-highsierra.png" width=400>
+<br/>
 
-[Download Link](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/Firewatch.zip)
+### High Sierra
 
-## High Sierra
+Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*  
+<br/>
 
-Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*
+[Download Link](https://www.jetsoncreative.com/24hourwindows/)  
+<br/><br/>
+***
+<img align="left" alt="New York thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-newyork.png" width=400>
+<br/>
 
-![High Sierra thumbnail](https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-highsierra.png)
+### New York
 
-[Download Link](https://www.jetsoncreative.com/24hourwindows/)
+Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*  
+<br/>
 
-## New York
+[Download Link](https://www.jetsoncreative.com/24hourwindows/)  
+<br/><br/>
+***
+<img align="left" alt="San Francisco thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-sanfrancisco.png" width=400>
+<br/>
 
-Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*
+### San Francisco
 
-![New York thumbnail](https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-newyork.png)
+Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*  
+<br/>
 
-[Download Link](https://www.jetsoncreative.com/24hourwindows/)
-
-## San Francisco
-
-Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*
-
-![San Francisco thumbnail](https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-sanfrancisco.png)
-
-[Download Link](https://www.jetsoncreative.com/24hourwindows/)
+[Download Link](https://www.jetsoncreative.com/24hourwindows/)  
+<br/><br/>
+***
 
 __*__ Themes with an asterisk after their image credits have watermarks.
