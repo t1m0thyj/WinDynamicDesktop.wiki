@@ -16,7 +16,7 @@ The paid wallpapers listed after the free ones can be purchased in bundles for a
 Image Credits: [BloodyMarvellous](https://www.reddit.com/user/BloodyMarvellous)  
 Contributed by @PaQshet
 
-[Download Link](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/BitDay.zip)  
+[Download Link](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/BitDay.ddw)  
 <br/><br/>
 ***
 <img align="left" alt="Earth thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-earth.png" width=400 height=224>
@@ -38,7 +38,7 @@ Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/
 Image Credits: [Himawari 8](http://himawari8.nict.go.jp/)  
 Contributed by @Bagetta
 
-[Download Link](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/Earth_View.zip)  
+[Download Link](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/Earth_View.ddw)  
 <br/><br/>
 ***
 <img align="left" alt="Firewatch thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/firewatch.png" width=400 height=224>
@@ -49,7 +49,7 @@ Contributed by @Bagetta
 Image Credits: [Olly Moss](http://ollymoss.com/firewatch/)*  
 Contributed by @danimart1991
 
-[Download Link](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/Firewatch.zip)  
+[Download Link](https://bitbucket.org/t1m0thyj/wdd-themes/downloads/Firewatch.ddw)  
 <br/><br/>
 ***
 <img align="left" alt="High Sierra thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-highsierra.png" width=400 height=224>
