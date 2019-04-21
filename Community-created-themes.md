@@ -2,7 +2,7 @@ The themes on this page have been created by users of WinDynamicDesktop. To use 
 
 Note: Themes with an asterisk after the image credits contain watermarks.
 
-## [NEW] Bundles
+## [NEW!] Bundles
 
 The paid wallpapers listed after the free ones can be purchased in bundles for a 50% discount from [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/#paid).
 
@@ -86,7 +86,7 @@ Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/
 <br/><br/>
 ***
 
-## [NEW] Paid
+## [NEW!] Paid
 
 <img align="left" alt="Bristlecone thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-bristlecone.png" width=400 height=224>
 <br/>
