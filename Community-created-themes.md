@@ -11,7 +11,7 @@ The paid wallpapers listed after the free ones can be purchased in bundles for a
 <img align="left" alt="BitDay thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/bitday.png" width=400 height=224>
 <br/>
 
-### BitDay
+### BitDay (4k)
 
 Image Credits: [BloodyMarvellous](https://www.reddit.com/user/BloodyMarvellous)  
 Contributed by @PaQshet
@@ -22,7 +22,7 @@ Contributed by @PaQshet
 <img align="left" alt="Earth thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-earth.png" width=400 height=224>
 <br/>
 
-### Earth
+### Earth (5k)
 
 Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*  
 <br/>
@@ -33,7 +33,7 @@ Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/
 <img align="left" alt="Earth View thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/earth_view.png" width=400 height=224>
 <br/>
 
-### Earth View
+### Earth View (5k)
 
 Image Credits: [Himawari 8](http://himawari8.nict.go.jp/)  
 Contributed by @Bagetta
@@ -44,7 +44,7 @@ Contributed by @Bagetta
 <img align="left" alt="Firewatch thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/firewatch.png" width=400 height=224>
 <br/>
 
-### Firewatch
+### Firewatch (1080p)
 
 Image Credits: [Olly Moss](http://ollymoss.com/firewatch/)*  
 Contributed by @danimart1991
@@ -55,7 +55,7 @@ Contributed by @danimart1991
 <img align="left" alt="High Sierra thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-highsierra.png" width=400 height=224>
 <br/>
 
-### High Sierra
+### High Sierra (5k)
 
 Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*  
 <br/>
@@ -66,7 +66,7 @@ Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/
 <img align="left" alt="New York thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-newyork.png" width=400 height=224>
 <br/>
 
-### New York
+### New York (5k)
 
 Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*  
 <br/>
@@ -77,7 +77,7 @@ Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/
 <img align="left" alt="San Francisco thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-sanfrancisco.png" width=400 height=224>
 <br/>
 
-### San Francisco
+### San Francisco (5k)
 
 Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/)*  
 <br/>
@@ -87,6 +87,8 @@ Image Credits: [24 Hour Wallpaper](https://www.jetsoncreative.com/24hourwindows/
 ***
 
 ## [NEW!] Paid
+
+(All paid wallpapers are 5k resolution)
 
 <img align="left" alt="Bristlecone thumbnail" src="https://raw.githubusercontent.com/wiki/t1m0thyj/WinDynamicDesktop/thumbnails/24hr-bristlecone.png" width=400 height=224>
 <br/>
