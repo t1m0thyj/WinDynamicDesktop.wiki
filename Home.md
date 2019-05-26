@@ -1,6 +1,6 @@
 Welcome to the WinDynamicDesktop wiki!
 
-Click on a link in the sidebar or one of the topics below to get started:
+Click on one of the topics below to get started:
 
 * [Community created themes](https://github.com/t1m0thyj/WinDynamicDesktop/wiki/Community-created-themes)
 * [Creating custom themes](https://github.com/t1m0thyj/WinDynamicDesktop/wiki/Creating-custom-themes)
