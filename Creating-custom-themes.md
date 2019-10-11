@@ -10,13 +10,9 @@ Each of the images you want to use in your theme must have the same filename, ex
 
 Theme files use the JSON format, which is human readable and easy to write. A nice online editor for JSON is available [here](https://www.jsonschemavalidator.net/), which validates the file as you type it.
 
-The name of the JSON file must be the name of the theme, with any spaces replaced by underscores, plus the `.json` extension (e.g., `Mojave_Desert.json`). Sample theme files can be found [here](https://github.com/t1m0thyj/WinDynamicDesktop/tree/master/src/themes) to see how they should be formatted. The following values are required in a theme file:
+The name of the JSON file must be the name of the theme, with any spaces replaced by underscores, plus the `.json` extension (e.g., `Mojave_Desert.json`). Sample theme files can be found [here](https://bitbucket.org/t1m0thyj/wdd-themes/src/master/input/default/) to see how they should be formatted. The following values are required in a theme file:
 
 * `displayName` (optional) - String containing the user friendly name of the theme (can contain spaces). If not present, the theme name will be derived from the JSON filename.
-* `imagesZipUri` - String telling the app where to look for images, must be one of the following:
-    * Local path - Path to folder containing theme images that the app can copy from. Must start with `file://` (e.g., `file://C:/Users/Admin/Pictures`).
-    * Internet URL - Direct link to ZIP file containing theme images that the app can download and extract (e.g., `https://files.rb.gd/mojave_dynamic.zip`). Can contain multiple links separated by a pipe character (`|`) if there are download mirrors.
-    * `null` - App will not look for images. You must manually copy them to the *themes* folder, inside of a folder with the same name as the JSON file.
 * `imageFilename` - String containing the filename of each wallpaper image, with an asterisk (`*`) substituted for the image number (e.g., `mojave_dynamic_*.jpeg`).
 * `imageCredits` - String containing the name of the person or company that the images should be credited to (e.g., `Apple`, `Bob Ross`).
 * `dayHighlight` (optional) - Image number to show on left side of theme preview thumbnail
