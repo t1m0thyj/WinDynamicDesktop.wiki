@@ -6,7 +6,7 @@ Translations for WinDynamicDesktop are managed online using Zanata. Follow these
 
 # Testing new translations
 ![image](https://user-images.githubusercontent.com/22344007/66880557-6c6eae00-ef91-11e9-86a2-a4b07f02bc14.png)
-1. Click the arrow next to "messages" in Zanata to open the dropdown menu.
+1. Select your language in Zanata, then click the arrow next to "messages" to open the dropdown menu.
 1. Right-click on the "Download translated [.po]" link and select "Copy Link Location".
 1. Select "More Options" -> "Edit Configuration File" from the WinDynamicDesktop system tray menu (see image below).
 1. Look for a line in the config file that says `"language": "XXX"` (where XXX is the ID of the language you currently have selected).
