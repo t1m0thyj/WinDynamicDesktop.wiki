@@ -1,7 +1,8 @@
 # Translating message strings
 Translations for WinDynamicDesktop are managed online using Zanata. Follow these steps to translate the app into your own language:
 1. Sign into [Zanata](https://translate.zanata.org/) or create an account.
-1. Select your language from [this list](https://translate.zanata.org/languages), then click "Join Team" to request to be a translator. You'll need to wait for your join request to be approved in order to have edit permissions.
+1. Select your language from [this list](https://translate.zanata.org/languages), then click "Join Team" to request to be a translator.
+1. Wait for your join request to be approved in order to have edit permissions.
 1. Select the newest version of WinDynamicDesktop from [here](https://translate.zanata.org/project/view/windynamicdesktop).
 1. Select your language in the list on the left, then click on "messages" on the right and start translating.
 
