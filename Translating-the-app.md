@@ -1,12 +1,8 @@
 # Translating message strings
-Translations for WinDynamicDesktop are managed online using Zanata. Follow these steps to translate the app into your own language:
-1. Sign into [Zanata](https://translate.zanata.org/) or create an account.
-1. Select your language from [this list](https://translate.zanata.org/languages), then click "Join Team" and request to be a translator.
-1. Wait for your join request to be approved in order to have permission to edit translations.
-1. Select the newest version of WinDynamicDesktop from [here](https://translate.zanata.org/project/view/windynamicdesktop).
-1. Select your language in the list on the left, then click on "messages" on the right and start translating.
+Translations for WinDynamicDesktop are managed online using POEditor. Click [here](https://poeditor.com/join/project/DEgfVpyuiK) to start translating.
 
 # Testing new translations
+## TODO Document new process for POEditor, the steps below for Zanata are obsolete
 ![image](https://user-images.githubusercontent.com/22344007/66880557-6c6eae00-ef91-11e9-86a2-a4b07f02bc14.png)
 1. Select your language in Zanata, then click the arrow next to "messages" to open the dropdown menu.
 1. Right-click on the "Download translated [.po]" link and select "Copy Link Location".
