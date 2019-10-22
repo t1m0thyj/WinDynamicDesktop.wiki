@@ -1,5 +1,5 @@
 # Translating message strings
-Translations for WinDynamicDesktop are managed online using POEditor. Click [here](https://poeditor.com/join/project/DEgfVpyuiK) to start translating.
+Translations for WinDynamicDesktop are managed online using POEditor. If you want to help translate the project, click [here](https://poeditor.com/join/project/DEgfVpyuiK).
 
 # Testing new translations
 ## TODO Document new process for POEditor, the steps below for Zanata are obsolete
