@@ -26,4 +26,4 @@ The name of the JSON file must be the name of the theme, with any spaces replace
 
 After you have created your JSON file, open the theme manager in WinDynamicDesktop and click the "Import from file..." button. Select the file for your custom theme and you should now see it added to the list of themes. If you want to delete a custom theme, right click on it in the list of themes and select "Remove".
 
-If you have created a custom theme and would like it to be added to the list of community created themes on GitHub, you can create an issue and start the title with "New Theme". Make sure to attach your theme file, and either upload a ZIP containing the image files or provide a link if the ZIP is hosted online. Also be sure to include a link for image credits so that proper attribution can be given.
+If you have created a custom theme and would like it to be added to the list of community created themes on GitHub, you can submit it using [this form](https://docs.google.com/forms/d/e/1FAIpQLScFNP4TTE9nZ_DrbLPMUubEE6h-TNuR2y5Spcr40oWGrORUEQ/viewform?usp=sf_link).
