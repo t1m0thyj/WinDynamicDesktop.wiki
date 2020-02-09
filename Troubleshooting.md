@@ -19,4 +19,4 @@ When reporting an issue it is useful to provide as much info as possible to repr
 1. Create a file named `debug.log` in the same folder where `WinDynamicDesktop.exe` is located (see the section above if you don't know where it is).
 1. Launch WinDynamicDesktop (if it's already running, exit from the system tray menu and restart it).
 1. The app will write data to the `debug.log` file. Attach this file to your bug report.
-1. Delete the `debug.log` file afterwards, to prevent WinDynamicDesktop from unnecessarily writing to it every time it launches.
+1. Delete the `debug.log` file afterwards, to prevent the app from unnecessarily writing to it every time it launches.
