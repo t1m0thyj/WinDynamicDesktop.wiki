@@ -17,6 +17,6 @@ Note: `%LOCALAPPDATA%` is an environment variable that you can type into File Ex
 When reporting an issue it is useful to provide as much info as possible to reproduce it. The file `WinDynamicDesktop.exe.log` only contains information about any errors that have occurred. Follow these steps to log all of your app config data (with location info redacted for privacy):
 
 1. Create a file named `debug.log` in the same folder where `WinDynamicDesktop.exe` is located (see the section above if you don't know where it is).
-1. Launch WinDynamicDesktop (if it is already running, exit from the system tray menu and restart it).
-1. The app will output data to the `debug.log` file. Attach this file to your bug report.
+1. Launch WinDynamicDesktop (if it's already running, exit from the system tray menu and restart it).
+1. The app will write data to the `debug.log` file. Attach this file to your bug report.
 1. Delete the `debug.log` file afterwards, to prevent WinDynamicDesktop from unnecessarily writing to it every time it launches.
