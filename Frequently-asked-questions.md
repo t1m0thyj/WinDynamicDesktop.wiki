@@ -20,4 +20,4 @@ To make the app store its settings and theme files in a different folder from th
 
 ## Why were some features removed in version 4?
 
-Prior to version 4, the app was accumulating features that were not related to dynamic wallpaper: "Change Windows 10 app/system theme", "Change screen brightness", and "Change lockscreen image". These features were removed from the core app in version 4, and they are now available through PowerShell scripts [here](https://windd.info/scripts/).
+Prior to version 4, the app was accumulating features that were not related to macOS's dynamic wallpaper functionality: "Change Windows 10 app/system theme", "Change screen brightness", and "Change lockscreen image". These features were removed from the core app in version 4, and they are now available through PowerShell scripts [here](https://windd.info/scripts/).
