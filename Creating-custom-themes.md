@@ -17,9 +17,9 @@ The name of the JSON file must be the name of the theme, with any spaces replace
 * `imageCredits` - String containing the name of the person or company that the images should be credited to (e.g., `Apple`, `Bob Ross`).
 * `dayHighlight` (optional) - Image number to show on left side of theme preview thumbnail
 * `nightHighlight` (optional) - Image number to show on right side of theme preview thumbnail
-* `sunriseImageList` - Array of numbers listing the image numbers to display throughout the sunrise period (from when the sun is 12 degrees below to 6 degrees above the horizon).
+* `sunriseImageList` - Array of numbers listing the image numbers to display throughout the sunrise period (from when the sun is 6 degrees below to 6 degrees above the horizon).
 * `dayImageList` - Array of numbers listing the image numbers to display throughout the day (between sunrise and sunset). They will display in the order you list them, each for the same length of time. If you have 12 images listed and there are 12 hours between sunrise and sunset, each image will show for an hour.
-* `sunsetImageList` - Array of numbers listing the image numbers to display throughout the sunset period (from when the sun is 6 degrees above to 12 degrees below the horizon).
+* `sunsetImageList` - Array of numbers listing the image numbers to display throughout the sunset period (from when the sun is 6 degrees above to 6 degrees below the horizon).
 * `nightImageList` - Array of numbers listing the image numbers to display throughout the night (between sunset and sunrise). The behavior is identical to `dayImageList` which is described above.
 
 ## Managing custom themes
