@@ -1,6 +1,8 @@
 # Translating message strings
 Translations for WinDynamicDesktop are managed online using POEditor. If you want to help translate the project, you can join [here](https://poeditor.com/join/project/DEgfVpyuiK).
 
+After translating the messages in POEditor, you can test your translation using the instructions below. If at least 50% of messages have been translated for a new language, your translation will be added to the next release of WinDynamicDesktop.
+
 # Testing new translations
 ![image](https://user-images.githubusercontent.com/22344007/68727324-1130db00-0592-11ea-92e3-2fa7236ee106.png)
 1. Click the arrow next to your username in POEditor and select "Account settings".
