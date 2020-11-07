@@ -1,4 +1,4 @@
-WinDynamicDesktop includes the Mojave dynamic desktop themes by default, and you can download community created themes [here](Community-created-themes). If you want to use a different set of wallpaper images, follow the instructions below to create your own custom theme.
+WinDynamicDesktop includes the macOS dynamic desktop themes by default, and you can download community created themes [here](Community-created-themes). If you want to use a different set of wallpaper images, follow the instructions below to create your own custom theme.
 
 ## Image files
 
@@ -24,6 +24,6 @@ The name of the JSON file must be the name of the theme, with any spaces replace
 
 ## Managing custom themes
 
-After you have created your JSON file, open the theme manager in WinDynamicDesktop and click the "Import from file..." button. Select the file for your custom theme and you should now see it added to the list of themes. If you want to delete a custom theme, right click on it in the list of themes and select "Remove".
+After you have created your JSON file, open the theme manager in WinDynamicDesktop and click the "Import from file..." button. Select the file for your custom theme and you should now see it added to the list of themes. If you want to delete a custom theme, right click on it in the list of themes and select "Delete permananently".
 
 If you have created a custom theme and would like it to be added to the list of community created themes on GitHub, you can submit it using [this form](https://docs.google.com/forms/d/e/1FAIpQLScFNP4TTE9nZ_DrbLPMUubEE6h-TNuR2y5Spcr40oWGrORUEQ/viewform?usp=sf_link).
