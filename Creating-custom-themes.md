@@ -82,4 +82,4 @@ If you want to package your theme for others to use, rename the theme file to `t
 
 After you have created your JSON file, open the theme manager in WinDynamicDesktop and click the "Import from file..." button. Select the file for your custom theme and you should now see it added to the list of themes. If you want to delete a custom theme, right click on it in the list of themes and select "Delete permananently".
 
-If you have created a custom theme and would like it to be added to the list of community created themes on GitHub, you can submit it using [this form](https://docs.google.com/forms/d/e/1FAIpQLScFNP4TTE9nZ_DrbLPMUubEE6h-TNuR2y5Spcr40oWGrORUEQ/viewform?usp=sf_link).
+If you have created a custom theme and would like it to be added to the list of community created themes on the [WDD Themes site](https://windd.info/themes/), you can submit it following the steps [here](https://github.com/t1m0thyj/WDD-themes#readme).
