@@ -11,4 +11,4 @@ Click on a link in the sidebar or one of the topics below to get started:
   * [Finding where app is installed](https://github.com/t1m0thyj/WinDynamicDesktop/wiki/Troubleshooting#finding-where-app-is-installed)
   * [Obtaining detailed logs](https://github.com/t1m0thyj/WinDynamicDesktop/wiki/Troubleshooting#obtaining-detailed-logs)
 
-If you have any questions that are not answered in the topics above, you can ask them on [Gitter](https://gitter.im/t1m0thyj/WinDynamicDesktop).
+If you have any questions that are not answered in the topics above, you can ask them in [discussions](https://github.com/t1m0thyj/WinDynamicDesktop/discussions).
