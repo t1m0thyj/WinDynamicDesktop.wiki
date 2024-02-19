@@ -12,7 +12,7 @@ Translations are welcome in the [POEditor project](https://poeditor.com/join/pro
 
 ## How can I hide the tray icon?
 
-To run the app silently without an icon in the system tray, edit the configuration file `settings.conf` in the same folder as the EXE. Change the setting `"hideTrayIcon":false` to `"hideTrayIcon":true` (or add it if it doesn't exist), then restart the app.
+To run the app silently without an icon in the system tray, edit the configuration file `settings.json` in the same folder as the EXE. Change the setting `"hideTrayIcon": false` to `"hideTrayIcon": true` (or add it if it doesn't exist), then restart the app.
 
 ## How can I change the folder where config files are stored?
 
