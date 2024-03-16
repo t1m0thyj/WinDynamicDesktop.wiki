@@ -16,6 +16,8 @@ the folder where these are located will be different depending on how you instal
 
 When reporting an issue it is useful to provide as much info as possible to reproduce it. WinDynamicDesktop generates the following log files:
 * `WinDynamicDesktop.exe.log` contains a history of all error messages. If the app has crashed, attach this file to your bug report.
+
+    **Note:** If you have an old version of the app installed, this file may be named `WinDynamicDesktop.dll.log`.
 * `report.log` contains all of your app config data (with location info redacted for privacy). It is generated whenever the app crashes.
 * `debug.log` contains detailed log messages from the WinDynamicDesktop event scheduler. Is is only generated when debug logging is enabled. To enable it:
   * Set `"debugLogging": true` in `settings.json` and restart WinDynamicDesktop if it is already running.
