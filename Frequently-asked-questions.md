@@ -10,9 +10,14 @@ You are not limited to Apple's themes that come preinstalled with the app. Custo
 
 Translations are welcome in the [POEditor project](https://poeditor.com/join/project/DEgfVpyuiK). For instructions on how to test translations, see [Translating the app](https://github.com/t1m0thyj/WinDynamicDesktop/wiki/Translating-the-app).
 
-## How can I hide the tray icon?
+## How can I automate actions in the app?
 
-To run the app silently without an icon in the system tray, edit the configuration file `settings.json` in the same folder as the EXE. Change the setting `"hideTrayIcon": false` to `"hideTrayIcon": true` (or add it if it doesn't exist), then restart the app.
+Some of the actions performed by WinDynamicDesktop can be triggered from the command line:
+* `WinDynamicDesktop.exe /refresh` - Refresh wallpaper
+* `WinDynamicDesktop.exe /theme:<auto|dark|light>` - Toggle theme mode
+* `WinDynamicDesktop.exe /theme=<themeId>` - Set theme for all displays
+* `WinDynamicDesktop.exe /theme:<N>=<themeId>` - Set theme for display #N
+* `WinDynamicDesktop.exe /theme:L=<themeId>` - Set theme for lock screen
 
 ## How can I change the folder where config files are stored?
 
