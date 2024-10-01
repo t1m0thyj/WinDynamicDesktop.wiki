@@ -1,6 +1,6 @@
 WinDynamicDesktop includes the macOS dynamic desktop themes by default, and you can download community created themes [here](Community-created-themes). If you want to use a different set of wallpaper images, follow the instructions below to create your own custom theme.
 
-**Note:** See the following video from AddictiveTipsTV for a summary of the process: https://youtu.be/_pnF66tctQo?si=7-eFiIh9OI2uutFe
+**Note:** See this video from AddictiveTipsTV for a summary of the process: https://youtu.be/_pnF66tctQo?si=7-eFiIh9OI2uutFe
 
 ## Image files
 
