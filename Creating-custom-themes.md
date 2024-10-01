@@ -1,5 +1,7 @@
 WinDynamicDesktop includes the macOS dynamic desktop themes by default, and you can download community created themes [here](Community-created-themes). If you want to use a different set of wallpaper images, follow the instructions below to create your own custom theme.
 
+**Note:** See the following video from AddictiveTipsTV for a summary of the process: https://youtu.be/_pnF66tctQo?si=7-eFiIh9OI2uutFe
+
 ## Image files
 
 The images used by your theme can be any file format that is standard for Windows (JPEG, PNG, BMP, GIF, etc.). If you want to use a set of HEIC images (the format used by macOS for dynamic wallpapers), they need to be converted to a different format because HEIC is not natively supported by Windows. You can easily convert them to JPEG format with [this online image converter](https://strukturag.github.io/libheif/).
